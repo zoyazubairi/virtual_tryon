@@ -1,4 +1,3 @@
+1. pip install uvicorn fastapi python-dotenv replicate python-multipart
 
-2. pip install uvicorn fastapi python-dotenv replicate python-multipart
-
-3. run server : uvicorn main:app --reload
+2. run server : py -m uvicorn main:app --reload
